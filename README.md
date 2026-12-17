@@ -1,41 +1,23 @@
-# 🐾 Boğaziçi Pati Vakti - Boğaziçi Üniversitesi Kedi Besleme Oyunu
+# 🐾 Kampüs Patileri • Boğaziçi Pati Vakti (Pro Sürüm)
 
-Boğaziçi Üniversitesi kampüsünde geçen, öğrencilerin efsanevi kampüs kedilerini beslediği, sevdiği, fotoğrafladığı ve finallere hazırlanırken kedi mırlamasıyla stres attığı profesyonel mobil simülasyon oyunu.
+**Kampüs Patileri (Boğaziçi • BUHAY)** ekosistemiyle tam uyumlu, öğrencilerin efsanevi Boğaziçi kampüs kedilerini beslediği, sevdiği, fotoğrafladığı ve sınav stresini mırlama eşliğinde erittiği profesyonel simülasyon oyunu.
 
 🌐 **Canlı Oyna (GitHub Pages):** [https://yilmaz8056.github.io/bogazici-kedi-oyunu/](https://yilmaz8056.github.io/bogazici-kedi-oyunu/)
 
 ---
 
-### 📱 1. Tam Mobil & Dokunmatik Uyumluluk (Mobile-First)
-* **Kompakt Üst HUD Barı**: Mobil ekranlarda gereksiz dikey alan kaplamayan, tek satırda BUCARD puanını, stres barını ve ses/zaman kontrollerini sunan minimalist başlık.
-* **Canlı Kedi Göstergesi (Stage Live HUD)**: Kediyi beslerken veya severken tokluk ve mutluluk çubuklarının anlık değişimini doğrudan sahne üstünde görebilirsiniz (aşağı kaydırmaya gerek kalmaz).
-* **Canvas Altı Aksiyon Çubuğu**: Şipşak Foto, Mırlamalı Çalış, Masaj Tarağı ve Kırmızı Lazer butonları tuvalin altına taşınarak kedi okşama alanının parmaklarla kapanması engellendi.
-* **Kaydırma Koruması (`touch-action: none`)**: Ekranda kediyi okşarken veya lazer gezdirirken tarayıcının kazara aşağı-yukarı kayması engellendi.
-* **Haptik Titreşim Desteği**: Dokunmatik kaşıma, sevme ve ödül anlarında telefonunuzda zarif dokunsal titreşimler tetiklenir.
-* **Mobil Alt Menü (Native Bottom Dock)**: Ekranın en altına sabitlenen cam efektli menü (Pati, Kampüs, Pet Shop, Albüm, Görevler) ile tek elle kolay kullanım.
+### 🤝 Kampüs Patileri (BUHAY) Uyumluluğu
+* **Ortak Tasarım Sistemi**: Sıcak krem (`#faf7f2`) / derin gece (`#090e1a`) tema paleti, `#ff8c42` vurgu rengi, `icon-logo.png` BUHAY logosu ve FOUC önleyici `theme-init.js`.
+* **Otomatik Senkronizasyon**: `kampus-theme` (Açık/Koyu tema), `kampus_accent` (vurgu rengi), `kampus_volunteer_name` (BUCARD gönüllü adı) ve `kampus_score` (BUHAY İyilik Puanı) yerel depolama köprüsüyle ortak çalışır.
+* **Doğru Besleme Bilinci**: Tuzsuz haşlama tavuk, laktozsuz kedi sütü ve her kedinin BUHAY sağlık/kısırlaştırma durumu profil kartında yer alır.
 
----
+### 🛡️ Güvenlik & PWA Mimarisi
+* **Sıfır Inline Script / Handler / Style**: Sıkı Content Security Policy (`vercel.json`) uyumlu, XSS korumalı (`escapeHtml`, hex renk doğrulama, sıkı `localStorage` şema doğrulama ve clamp).
+* **SRI Korumalı CDN**: Font Awesome 6.4.0 `integrity` ve `crossorigin="anonymous"` ile güvenli yüklenir.
+* **Offline PWA**: `manifest.json` ve güvenilir alan adı kontrollü (`TRUSTED_CACHE_HOSTS`) `sw.js` Service Worker.
 
-### 🎨 2. Görsel İyileştirmeler & Kampüs Atmosferi
-* **Boğaziçi Manzaraları (Canvas Scenery)**:
-  * **Manzara**: Boğaziçi Köprüsü silüeti, ışıltılı Boğaz suları, tarihi taş korkuluklar ve uçuşan martılar.
-  * **Güney Çimler**: Albert Long Hall saat kulesi, yemyeşil çim tepeleri ve çiçekler.
-  * **Aptullah Kuran Kütüphanesi**: Ahşap kitap rafları ve yeşil camlı kütüphane çalışma lambası ışığı.
-  * **Kuzey Kampüs & Yemekhane**: Petek binasının ikonik geometrik cephe pencereleri.
-* **Günün Zaman Döngüsü**:
-  * Gündüz güneşi, efsanevi Boğaz gün batımı ve gece kütüphane yıldızları.
-* **Ayrıntılı & Karakteristik Kedi Çizimleri**:
-  * **Reis**: Vakur duruşlu iri sarman tekir çizgileri ve bilge bakışlar.
-  * **Prof. Mırmır**: Smokin kürk, beyaz önlük ve burnunda minik yuvarlak altın kütüphane gözlükleri!
-  * **Piramit**: Tombul calico yamaları ve kırmızı çanlı tasması.
-  * **Gölge**: Zümrüt yeşili gözleriyle kadife parlaklığında gece karası panter.
-  * **Byte**: Gri çizgili tekir ve siber laboratuvar tasması.
-  * **Fıstık & Pamuk**: Biri calico diğeri mavi-kehribar renkli heterokromi gözlü kar beyazı Van melezi yavru kedi!
-* **Dinamik Yüz & Göz İfadeleri**:
-  * Kediler parmağınızı/lazerinizi gözleriyle takip eder. Sevilirken hilal şeklinde gözlerini kısıp mırlar, gıdıklanırsa pembe allık yayar!
-
----
-
-### 🚀 Nasıl Oynanır?
-* Doğrudan tarayıcınızda veya telefonunuzda oynamak için: [https://yilmaz8056.github.io/bogazici-kedi-oyunu/](https://yilmaz8056.github.io/bogazici-kedi-oyunu/)
-* Ya da projeyi klonlayıp `index.html` dosyasını açabilirsiniz.
+### 🎨 Görsel & Oynanış Özellikleri
+* **6 İkonik Mekan & Dinamik Manzara**: Güney Çimler (Albert Long saat kulesi), Manzara (Boğaziçi Köprüsü, hareketli su parıltıları, uçan martılar), Aptullah Kuran Kütüphanesi (yeşil çalışma lambası), Kuzey Yemekhane (Petek cephesi), MAFM (kırmızı sinema koltukları ve projektör ışığı), Kare Blok (yanıp sönen sunucu LED'leri).
+* **7 Karakteristik Kedi**: Reis, Prof. Mırmır, Piramit, Gölge, Byte, Fıstık ve heterokromi gözlü Van melezi Pamuk. Dostluk **Lv.3**'te tüm kediler özel **Boğaziçi atkısı** takar!
+* **5 Aktif Bölüm Yeteneği**: CmpE (+%30 Byte puanı), Econ (%20 Pet Shop indirimi), Phil (Reis ile 2x dostluk), Psy (2x stres atma), MBG (%50 daha yavaş acıkma).
+* **Gerçek Zamanlı Ses Motoru**: Yarış durumu korumalı 26 Hz + nefes ritimli Web Audio mırlama sentezi, vapur düdüğü, martı sesi ve Kampüs Lofi müziği.
